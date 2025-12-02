@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Banjir</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+       
+        :root {
+            --soft-gray: #f7f7f7;
+            --light-gray: #e0e0e0;
+            --soft-pink: #fce4e4;
+            --accent-pink: #f4c2c2;
+            --text-dark: #333333;
+        }
+
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--soft-gray);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: var(--accent-pink);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .nav-link {
+            transition: all 0.3s ease;
+            color: var(--text-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+        }
+        .nav-link:hover {
+            background-color: var(--soft-pink);
+            color: var(--text-dark);
+        }
+        .active-link {
+            background-color: var(--soft-pink);
+            font-weight: 700;
+            border-bottom: 2px solid var(--text-dark);
+        }
+        .section-card {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+        .pink-bullet::before {
+            content: '•';
+            color: var(--accent-pink);
+            font-size: 1.5rem;
+            line-height: 1rem;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-100">
+
+   
+    <header class="header sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2 md:mb-0">Info Bencana</h1>
+            <nav class="flex flex-wrap justify-center md:space-x-4 space-x-2">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="jenis_bencana.html" class="nav-link">Jenis Bencana</a>
+                <a href="gempa_bumi.html" class="nav-link">Gempa Bumi</a>
+                <a href="banjir.html" class="nav-link active-link">Banjir</a>
+                <a href="mitigasi.html" class="nav-link">Mitigasi</a>
+                <a href="kontak.html" class="nav-link">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+   
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <h2 class="text-4xl font-extrabold text-gray-700 mb-8 text-center">Banjir: Ketika Air Melebihi Batas</h2>
+
+        <div class="section-card">
+            <h3 class="text-3xl font-semibold mb-4 border-b pb-2 border-accent-pink">Definisi Banjir</h3>
+            <p class="text-gray-600 leading-relaxed">Banjir adalah bencana hidrometeorologis yang terjadi ketika air dalam jumlah besar menenggelamkan daratan. Di Indonesia, banjir seringkali diperburuk oleh faktor manusia seperti penggundulan hutan dan pembuangan sampah yang sembarangan.</p>
+        </div>
+
+        <div class="section-card">
+            <h3 class="text-3xl font-semibold mb-4 border-b pb-2 border-accent-pink">Faktor Penyebab</h3>
+            <ul class="space-y-3 list-none">
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Curah Hujan Tinggi:** Hujan yang turun secara terus-menerus dan intens dalam waktu lama.</li>
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Perubahan Tata Guna Lahan:** Pengurangan daerah resapan air, seperti pembangunan di dataran banjir dan penggundulan hutan.</li>
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Sistem Drainase Buruk:** Saluran air yang tersumbat atau tidak memadai untuk menampung volume air.</li>
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Pasang Air Laut:** Terutama di wilayah pesisir, di mana pasang naik dapat menghambat aliran sungai ke laut.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h3 class="text-3xl font-semibold mb-4 border-b pb-2 border-accent-pink">Jenis dan Dampak</h3>
+            <p class="text-gray-600 mb-4">Banjir dapat dikategorikan menjadi beberapa jenis, termasuk banjir bandang (datang tiba-tiba dan cepat) dan banjir rob (air laut pasang). Dampaknya meliputi:</p>
+            <ul class="space-y-3 list-none">
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Kerugian Harta Benda:** Kerusakan rumah, kendaraan, dan gagal panen.</li>
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Masalah Kesehatan:** Penyebaran penyakit melalui air kotor, seperti diare dan leptospirosis.</li>
+                <li class="flex items-start text-gray-600"><span class="pink-bullet mr-2"></span>**Gangguan Aktivitas:** Lumpuhnya transportasi, sekolah, dan kegiatan ekonomi.</li>
+            </ul>
+            <a href="mitigasi.html" class="mt-4 inline-block bg-accent-pink text-white px-6 py-2 rounded-full hover:bg-red-400 transition-colors font-semibold">Lihat Cara Mitigasi Banjir &rarr;</a>
+        </div>
+    </main>
+
+   
+    <footer class="bg-light-gray text-center py-4 mt-8">
+        <p class="text-sm text-gray-600">&copy; 2025 Info Bencana Alam. Desain dengan sentuhan Soft Pink dan Soft Gray.</p>
+    </footer>
+
+</body>
+</html>

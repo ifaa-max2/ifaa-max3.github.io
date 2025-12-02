@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info Bencana Alam - Beranda</title>
+    <!-- Memuat Tailwind CSS CDN untuk styling yang mudah dan modern -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Definisi warna kustom */
+        :root {
+            --soft-gray: #f7f7f7; /* Abu-abu sangat lembut */
+            --light-gray: #e0e0e0; /* Abu-abu lembut */
+            --soft-pink: #fce4e4; /* Merah muda sangat lembut */
+            --accent-pink: #f4c2c2; /* Merah muda aksen */
+            --text-dark: #333333; /* Teks gelap */
+        }
+
+        /* Styling dasar */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--soft-gray);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: var(--accent-pink);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .nav-link {
+            transition: all 0.3s ease;
+            color: var(--text-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+        }
+        .nav-link:hover {
+            background-color: var(--soft-pink);
+            color: var(--text-dark);
+        }
+        .active-link {
+            background-color: var(--soft-pink);
+            font-weight: 700;
+            border-bottom: 2px solid var(--text-dark);
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-100">
+
+    <!-- Header & Navigasi -->
+    <header class="header sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2 md:mb-0">Info Bencana</h1>
+            <nav class="flex flex-wrap justify-center md:space-x-4 space-x-2">
+                <a href="index.html" class="nav-link active-link">Beranda</a>
+                <a href="jenis_bencana.html" class="nav-link">Jenis Bencana</a>
+                <a href="gempa_bumi.html" class="nav-link">Gempa Bumi</a>
+                <a href="banjir.html" class="nav-link">Banjir</a>
+                <a href="mitigasi.html" class="nav-link">Mitigasi</a>
+                <a href="kontak.html" class="nav-link">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <section class="text-center mb-12">
+            <h2 class="text-5xl font-extrabold text-gray-700 mb-4">Selamat Datang di Pusat Informasi Bencana Alam</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Kesadaran dan persiapan adalah kunci untuk menghadapi tantangan alam. Mari belajar bersama tentang berbagai jenis bencana dan cara terbaik untuk melindungi diri dan komunitas kita.</p>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-8">
+            <!-- Kartu 1: Jenis Bencana -->
+            <div class="card p-6 border-t-4 border-accent-pink">
+                <h3 class="text-2xl font-semibold mb-3 text-gray-700">Kenali Jenis-Jenisnya</h3>
+                <p class="text-gray-500 mb-4">Pelajari kategori-kategori utama bencana alam, mulai dari geologis, hidrometeorologis, hingga biologis.</p>
+                <a href="jenis_bencana.html" class="text-accent-pink font-medium hover:underline">Lihat Selengkapnya &rarr;</a>
+            </div>
+
+            <!-- Kartu 2: Mitigasi -->
+            <div class="card p-6 border-t-4 border-accent-pink">
+                <h3 class="text-2xl font-semibold mb-3 text-gray-700">Siap Siaga dan Mitigasi</h3>
+                <p class="text-gray-500 mb-4">Pahami langkah-langkah yang harus dilakukan sebelum, selama, dan setelah bencana terjadi untuk meminimalkan dampak.</p>
+                <a href="mitigasi.html" class="text-accent-pink font-medium hover:underline">Pelajari Mitigasi &rarr;</a>
+            </div>
+
+            <!-- Kartu 3: Contoh Detail -->
+            <div class="card p-6 border-t-4 border-accent-pink">
+                <h3 class="text-2xl font-semibold mb-3 text-gray-700">Fokus pada Gempa dan Banjir</h3>
+                <p class="text-gray-500 mb-4">Informasi mendalam mengenai dua bencana yang paling sering terjadi di Indonesia: Gempa Bumi dan Banjir.</p>
+                <a href="gempa_bumi.html" class="text-accent-pink font-medium hover:underline">Detail Bencana &rarr;</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-gray text-center py-4 mt-8">
+        <p class="text-sm text-gray-600">&copy; 2025 Info Bencana Alam. Desain dengan sentuhan Soft Pink dan Soft Gray.</p>
+    </footer>
+
+</body>
+</html>

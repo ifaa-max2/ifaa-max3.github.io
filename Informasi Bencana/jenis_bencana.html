@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenis-Jenis Bencana Alam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Definisi warna kustom (sama dengan index.html) */
+        :root {
+            --soft-gray: #f7f7f7;
+            --light-gray: #e0e0e0;
+            --soft-pink: #fce4e4;
+            --accent-pink: #f4c2c2;
+            --text-dark: #333333;
+        }
+
+        /* Styling dasar */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--soft-gray);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: var(--accent-pink);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .nav-link {
+            transition: all 0.3s ease;
+            color: var(--text-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+        }
+        .nav-link:hover {
+            background-color: var(--soft-pink);
+            color: var(--text-dark);
+        }
+        .active-link {
+            background-color: var(--soft-pink);
+            font-weight: 700;
+            border-bottom: 2px solid var(--text-dark);
+        }
+        .disaster-item {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+            border-left: 5px solid var(--accent-pink);
+            transition: all 0.3s;
+        }
+        .disaster-item:hover {
+            background-color: var(--soft-pink);
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-100">
+
+    <!-- Header & Navigasi -->
+    <header class="header sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2 md:mb-0">Info Bencana</h1>
+            <nav class="flex flex-wrap justify-center md:space-x-4 space-x-2">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="jenis_bencana.html" class="nav-link active-link">Jenis Bencana</a>
+                <a href="gempa_bumi.html" class="nav-link">Gempa Bumi</a>
+                <a href="banjir.html" class="nav-link">Banjir</a>
+                <a href="mitigasi.html" class="nav-link">Mitigasi</a>
+                <a href="kontak.html" class="nav-link">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <h2 class="text-4xl font-extrabold text-gray-700 mb-8 text-center">Mengenal Jenis-Jenis Bencana Alam</h2>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Bencana 1: Gempa Bumi -->
+            <div class="disaster-item">
+                <h3 class="text-2xl font-semibold mb-2 text-gray-800">Gempa Bumi</h3>
+                <p class="text-gray-600 mb-3">Getaran atau guncangan yang terjadi di permukaan bumi akibat pelepasan energi dari dalam secara tiba-tiba yang menciptakan gelombang seismik.</p>
+                <a href="gempa_bumi.html" class="text-accent-pink font-medium hover:underline">Baca Detail Gempa Bumi &rarr;</a>
+            </div>
+
+            <!-- Bencana 2: Banjir -->
+            <div class="disaster-item">
+                <h3 class="text-2xl font-semibold mb-2 text-gray-800">Banjir</h3>
+                <p class="text-gray-600 mb-3">Keadaan di mana suatu daerah terendam air dalam volume besar yang melebihi kapasitas saluran air, seringkali disebabkan curah hujan tinggi.</p>
+                <a href="banjir.html" class="text-accent-pink font-medium hover:underline">Baca Detail Banjir &rarr;</a>
+            </div>
+
+            <!-- Bencana 3: Tsunami -->
+            <div class="disaster-item">
+                <h3 class="text-2xl font-semibold mb-2 text-gray-800">Tsunami</h3>
+                <p class="text-gray-600 mb-3">Gelombang air laut besar yang dipicu oleh perpindahan vertikal dasar laut secara mendadak, biasanya akibat gempa bawah laut atau letusan gunung berapi.</p>
+            </div>
+
+            <!-- Bencana 4: Erupsi Gunung Berapi -->
+            <div class="disaster-item">
+                <h3 class="text-2xl font-semibold mb-2 text-gray-800">Erupsi Gunung Berapi</h3>
+                <p class="text-gray-600 mb-3">Peristiwa keluarnya magma dari perut bumi, membawa material seperti gas, abu, lava, dan batuan pijar, serta awan panas.</p>
+            </div>
+
+            <!-- Bencana 5: Angin Topan (Badai) -->
+            <div class="disaster-item">
+                <h3 class="text-2xl font-semibold mb-2 text-gray-800">Angin Topan</h3>
+                <p class="text-gray-600 mb-3">Sistem badai besar dengan pusat bertekanan rendah dan badai petir yang menghasilkan angin kencang berputar spiral dan hujan lebat.</p>
+            </div>
+
+            <!-- Bencana 6: Kekeringan -->
+            <div class="disaster-item">
+                <h3 class="text-2xl font-semibold mb-2 text-gray-800">Kekeringan</h3>
+                <p class="text-gray-600 mb-3">Kekurangan pasokan air yang berkepanjangan dan parah, terutama di daerah yang secara normal tidak kering, menyebabkan kerusakan ekologis dan kerugian ekonomi.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-gray text-center py-4 mt-8">
+        <p class="text-sm text-gray-600">&copy; 2025 Info Bencana Alam. Desain dengan sentuhan Soft Pink dan Soft Gray.</p>
+    </footer>
+
+</body>
+</html>
